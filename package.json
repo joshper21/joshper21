@@ -1,0 +1,17 @@
+{
+  "name": "discord-electron-wrapper",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "abcd",
+  "license": "MIT",
+  "description": "",
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^39.2.1"
+  }
+}
